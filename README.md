@@ -21,4 +21,4 @@ Proyek capstone untuk menganalisis dampak penggunaan AI di berbagai negara mengg
 3. Jalankan cell secara berurutan
 
 ## Author
-Nama Kamu - [email@example.com]
+Rahma Yani

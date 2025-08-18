@@ -8,8 +8,8 @@ Proyek capstone untuk menganalisis dampak penggunaan AI di berbagai negara mengg
 
 ## Struktur Project
 - `Clustering_Dampak_AI.ipynb` → Notebook utama
-- `data/` → Dataset (atau link sumber dataset)
-- `docs/` → Laporan & presentasi
+- `csv/` → Dataset (atau link sumber dataset)
+- `pdf/` → Laporan / Slide presentasi
 
 ## Hasil
 - Terbentuk 3 cluster dengan karakteristik berbeda.
@@ -19,6 +19,9 @@ Proyek capstone untuk menganalisis dampak penggunaan AI di berbagai negara mengg
 1. Clone repository ini
 2. Buka file `.ipynb` di Google Colab / Jupyter Notebook
 3. Jalankan cell secara berurutan
+
+## Link Source
+Kaggle: https://www.kaggle.com/datasets/atharvasoundankar/impact-of-ai-on-digital-media-2020-2025?resource=download
 
 ## Author
 Rahma Yani
